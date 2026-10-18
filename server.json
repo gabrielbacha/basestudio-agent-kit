@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gabrielbacha/basestudio",
+  "title": "BaseStudio",
+  "description": "Query and change Obsidian Bases and BaseStudio databases with the BaseStudio app's own code.",
+  "websiteUrl": "https://basestudio.dev",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "transport": {
+        "type": "stdio"
+      },
+      "identifier": "https://github.com/gabrielbacha/basestudio-agent-kit/releases/download/v1.0.0/basestudio.mcpb",
+      "fileSha256": "fa4927b78713ddcf96ce4fde93b8eea2a15c1cc0ba887587a8da64e23995dd64"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gabrielbacha/basestudio-agent-kit",
+    "source": "github"
+  },
+  "version": "1.0.0"
+}
