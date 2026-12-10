@@ -1,6 +1,6 @@
 # BaseStudio for AI agents
 
-[BaseStudio](https://basestudio.dev) is a database editor for Obsidian Bases. This repository gives AI agents a
+[BaseStudio](https://basestudio.dev/?utm_source=github&utm_medium=referral&utm_campaign=github_basestudio&utm_content=agent_kit_readme) is a database editor for Obsidian Bases. This repository gives AI agents a
 supported way to use it:
 
 - **An MCP server.** The BaseStudio app serves it with `basestudio mcp`. Agents can list views and properties, query
@@ -9,7 +9,7 @@ supported way to use it:
 - **An Agent Skill** (`skills/basestudio/SKILL.md`). It teaches an agent to use BaseStudio through MCP or the
   `basestudio` command line.
 
-Both need the BaseStudio desktop app for macOS, with its command line installed (**BaseStudio → Install Command Line
+Both need the BaseStudio desktop app for macOS or Linux, with its command line installed (**BaseStudio → Install Command Line
 Tool…**).
 
 ## Install
@@ -34,4 +34,4 @@ codex mcp add basestudio -- basestudio mcp
 
 In Claude Desktop, open `basestudio.mcpb` from the latest release.
 
-Documentation: [basestudio.dev/docs/reference/mcp](https://basestudio.dev/docs/reference/mcp/).
+Documentation: [basestudio.dev/docs/reference/mcp](https://basestudio.dev/docs/reference/mcp/?utm_source=github&utm_medium=referral&utm_campaign=github_basestudio&utm_content=agent_kit_readme).

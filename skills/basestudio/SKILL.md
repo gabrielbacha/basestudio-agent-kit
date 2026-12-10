@@ -2,7 +2,7 @@
 name: basestudio
 description: Query and change Obsidian Bases (.base files) and BaseStudio databases (.basestudio files) through the BaseStudio app's MCP server or its basestudio command line. Use it to list a Base's views and properties, query a view with its filters, formulas and sorting, read a record, change one or many records, create, trash and restore records, and undo or redo changes in the history the app shares. Use it whenever a task reads or edits the records of an Obsidian Base or a BaseStudio database.
 license: Proprietary. The skill text may be copied and installed freely; BaseStudio itself is commercial software.
-compatibility: Needs the BaseStudio desktop app (macOS) from https://basestudio.dev, with its command line installed (BaseStudio → Install Command Line Tool…).
+compatibility: Needs the BaseStudio desktop app (macOS or Linux) from https://basestudio.dev, with its command line installed (BaseStudio → Install Command Line Tool…).
 metadata:
   author: Gabriel Bacha
   homepage: https://basestudio.dev
